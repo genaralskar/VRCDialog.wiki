@@ -1,6 +1,7 @@
 ### Basics
 
-Note: Variables names and values cannot contain a `,` or `;`. You will NOT get a warning if your names/values contain these characters
+Note: Variables names and values cannot contain a `,` or `;`. You will NOT get a warning if your names/values contain these characters  
+Variables are stored locally per player. There is currently not a way to sync variables between players
 
 Basic variable syntax goes `varName,varValue`. Each pair is separated by a `,` (comma).
 
