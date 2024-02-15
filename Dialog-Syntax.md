@@ -82,6 +82,7 @@ Strings: `==`, `is` (same as `==`)
 <<if $numberOfDucks >= 14>>
 <<if $hasTooManyDucks is true>>
 <<if $name == "DuckLoverYouCan'tStopMe!">>
+```
 
 ### Setting Vars
 ```
